@@ -1,0 +1,21 @@
+# Build and compiled files
+bin/
+*.class
+*.jar
+
+# Generated output files
+*.DCT
+*.rgb
+*.tmp.DCT
+*.zip
+
+# OS and IDE files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
